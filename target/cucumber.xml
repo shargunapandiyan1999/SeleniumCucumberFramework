@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="40.845" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Adactin Hotel Booking" name="Book hotel successfully" time="40.67">
+<system-out><![CDATA[
+Given user is on adactin page...............................................passed
+When user login using excel data............................................passed
+And user search hotel using excel data......................................passed
+Then user validates select hotel page.......................................passed
+And user select hotel radio button..........................................passed
+And user click continue button..............................................passed
+Then user enters booking details using excel data...........................passed
+And user clicks book now....................................................passed
+And user clicks my itinerary button.........................................passed
+]]></system-out>
+</testcase>
+</testsuite>
+
