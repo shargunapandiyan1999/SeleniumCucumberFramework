@@ -6,7 +6,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'repo-url'
+                git 'https://github.com/shargunapandiyan1999/SeleniumCucumberFramework.git'
             }
         }
 
